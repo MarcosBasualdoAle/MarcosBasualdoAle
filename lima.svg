@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 238" width="1000" height="238">
+<title>Hola, soy Marcos Basualdo. Desarrollo backend y full stack en Lima, Perú.</title>
+<defs>
+<linearGradient id="sky" x2="1" y2=".35"><stop stop-color="#101326"/><stop offset=".55" stop-color="#302357"/><stop offset=".83" stop-color="#955990"/><stop offset="1" stop-color="#ff9969"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff5bb"/><stop offset="1" stop-color="#ffb244"/></linearGradient>
+</defs>
+<rect width="1000" height="238" fill="url(#sky)"/>
+<circle cx="800" cy="136" r="86" fill="#ffc077" opacity=".12"/>
+<circle cx="800" cy="136" r="64" fill="url(#sun)"/>
+<path fill="#533d73" d="M540 161L681 148 729 157 776 166H1000V238H540Z"/>
+<path fill="#ffc37f" d="M727 166h144l-76 5zm39 11h86l-72 4zm-8 12h69l-53 3zm39 11h56l-44 3z"/>
+<path fill="#332758" d="M1000 123L957 139 949 160 907 171 889 187 834 202 775 238H1000Z"/>
+<path fill="#14152e" d="M0 200L488 204 603 217 744 238H0ZM1000 155L958 166 930 165 906 174 893 204 864 214 842 238H1000Z"/>
+<path fill="#191833" d="M918 171L925 94H941L948 171ZM918 99V94H948V99ZM921 79L933 67 945 79Z"/>
+<path stroke="#191833" stroke-width="3" d="M933 70V60M924 79V95M942 79V95"/>
+<path stroke="#ffe6aa" stroke-width="8" d="M927 87H939M925 117H941M923 141H943"/>
+<path stroke="#231b40" fill="none" stroke-width="2.5" d="M669 82q8-2 13 5 3-8 13-9M709 60q7 0 10 5 4-7 11-7M687 104q5-2 10 3 3-6 9-6"/>
+<g font-family="Verdana, sans-serif" fill="white">
+<text x="48" y="61" font-size="23">Hola, soy</text>
+<text x="45" y="126" font-size="58" font-weight="700">Marcos Basualdo<tspan fill="#ffca54">.</tspan></text>
+<text x="48" y="174" font-size="22" fill="#ffce63" font-weight="bold">Backend &amp; Full Stack</text>
+<text x="330" y="174" font-size="21">Lima, Perú</text>
+</g></svg>
