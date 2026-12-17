@@ -21,7 +21,7 @@ Estudio **Ingeniería de Software en la Universidad Nacional Mayor de San Marcos
 | **[Marketing CRM](https://github.com/MarcosBasualdoAle/CRM-Marketing-Module)** · [Demo](https://marketing-crm-pearl.vercel.app) | Diseñé el modelo de datos para encuestas personalizadas e implementé una alerta para derivar prospectos urgentes a telemarketing. |
 | **[AlToque](https://github.com/Geleon515/AlToque)** · [Demo](https://al-toque-nine.vercel.app) | Integré Mapbox y Supabase Realtime para que los clientes pudieran seguir la llegada de su técnico en el mapa. |
 | **[Tutor Virtual](https://github.com/Miguel-Taco/TUTOR-VIRTUAL)** · [Demo](https://tutor-virtual-sigma.vercel.app) | Implementé un chatbot con la API de Gemini para interpretar fotos de ejercicios matemáticos y resolver consultas en lenguaje natural. |
-| **Investigación FISI** | Colaboré en la carga masiva de proyectos de investigación, las alertas de convocatorias y la exportación de reportes. |
+| **[SGPI](https://github.com/mrcastilla8/JP-SAC)** · Sistema de Gestión de Proyectos de Investigación | Colaboré en la carga masiva de proyectos de la FISI, las alertas de convocatorias y la exportación de reportes. |
 
 ### 🎓 Formación complementaria
 
