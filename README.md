@@ -11,7 +11,7 @@ Estudio **Ingeniería de Software en la Universidad Nacional Mayor de San Marcos
 ### 🛠️ Tecnologías
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,nodejs,react,js,html,css,supabase,git&amp;perline=5" alt="Java, Spring Boot, MySQL, Node.js, React, JavaScript, HTML, CSS, Supabase y Git" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,nodejs,react,js,html,css,supabase,git&amp;perline=10" alt="Java, Spring Boot, MySQL, Node.js, React, JavaScript, HTML, CSS, Supabase y Git" />
 </p>
 
 ### 🚀 Experiencia en proyectos universitarios
@@ -30,5 +30,7 @@ Estudio **Ingeniería de Software en la Universidad Nacional Mayor de San Marcos
 
 ### 📊 Actividad en GitHub
 
-![Repositorios públicos](https://img.shields.io/github/user-repos/MarcosBasualdoAle?style=flat-square&color=7155aa&label=Repositorios%20p%C3%BAblicos)
-![Estrellas recibidas](https://img.shields.io/github/stars/MarcosBasualdoAle?style=flat-square&color=ffbe49&label=Estrellas)
+[![Repositorios públicos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMarcosBasualdoAle&query=%24.public_repos&label=Repositorios%20p%C3%BAblicos&style=flat-square&color=7155aa)](https://github.com/MarcosBasualdoAle?tab=repositories)
+[![Commits de Marketing CRM](https://img.shields.io/github/commit-activity/t/MarcosBasualdoAle/CRM-Marketing-Module?label=Commits%20del%20equipo%20en%20CRM&style=flat-square&color=ffbe49)](https://github.com/MarcosBasualdoAle/CRM-Marketing-Module/commits/)
+
+[Ver mis contribuciones](https://github.com/MarcosBasualdoAle#js-contribution-activity) · [Logros en GitHub](https://github.com/MarcosBasualdoAle?tab=achievements)
